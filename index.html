@@ -1,0 +1,1254 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞精品区_东莞品质生活街区_东莞城市精选指南</title>
+<meta name="description" content="东莞精品区是一份聚焦东莞品质生活街区的城市精选指南，收录商圈探店、咖啡烘焙、文创市集、周末路线与本地评论，适合想高效安排东莞吃逛玩的本地人与来访者。">
+<meta name="keywords" content="东莞商圈探店,东莞咖啡烘焙,东莞文创市集,东莞周末路线,东莞品质生活">
+<style>
+:root{
+  --ink:#1b1f24;
+  --ink-2:#3c444e;
+  --ink-3:#6b7480;
+  --line:#e3e6ea;
+  --line-2:#eef0f3;
+  --bg:#f7f5f1;
+  --panel:#ffffff;
+  --brand:#0f5c4d;
+  --brand-2:#12816b;
+  --brand-soft:#e6f1ed;
+  --accent:#c2671f;
+  --accent-soft:#fbf0e4;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(20,28,36,.05),0 8px 24px rgba(20,28,36,.06);
+  --shadow-sm:0 1px 2px rgba(20,28,36,.06);
+  --gap:22px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --head-h:60px;
+  --notice-h:38px;
+  --stick:calc(var(--head-h) + var(--notice-h));
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  font-size:15px;
+  line-height:1.75;
+}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+section[id],div[id]{scroll-margin-top:calc(var(--stick) + 14px)}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice{
+  position:sticky;top:0;z-index:60;
+  height:var(--notice-h);
+  display:flex;align-items:center;
+  background:var(--brand);
+  color:#eaf5f1;
+  font-size:13px;
+  letter-spacing:.01em;
+}
+.notice .wrap{display:flex;align-items:center;gap:10px;width:100%}
+.notice .tag{
+  flex:none;
+  background:var(--accent);color:#fff;
+  font-size:11px;font-weight:700;
+  padding:2px 8px;border-radius:999px;
+  letter-spacing:.08em;
+}
+.notice .roll{
+  overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+  flex:1 1 auto;min-width:0;
+}
+.notice a{color:#fff;text-decoration:underline;text-underline-offset:3px;flex:none;font-weight:600}
+.notice a:hover{opacity:.85}
+
+/* ---------- 页头 ---------- */
+.head{
+  position:sticky;top:var(--notice-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head .wrap{height:100%;display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt b{font-size:16.5px;letter-spacing:.04em;font-weight:800}
+.brand-txt span{font-size:10.5px;color:var(--ink-3);letter-spacing:.18em;text-transform:uppercase}
+.nav{display:flex;align-items:center;gap:2px;margin-left:8px;flex-wrap:nowrap;overflow:hidden}
+.nav a{
+  padding:7px 11px;border-radius:8px;font-size:14px;color:var(--ink-2);
+  white-space:nowrap;transition:background .15s,color .15s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;
+  border:1px solid var(--line);border-radius:999px;
+  padding:5px 6px 5px 12px;background:#fbfbfa;
+}
+.search input{
+  border:0;background:transparent;outline:none;width:132px;
+  font-size:13.5px;color:var(--ink);font-family:inherit;
+}
+.search input::placeholder{color:#9aa2ac}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:5px 12px;font-size:12.5px;cursor:pointer;font-weight:600;
+}
+.search button:hover{background:var(--brand-2)}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:6px 10px;font-size:13px;cursor:pointer;color:var(--ink-2);
+}
+
+/* ---------- 容器 ---------- */
+.wrap{width:100%;max-width:1360px;margin:0 auto;padding:0 22px}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(1200px 420px at 12% -10%, rgba(18,129,107,.16), transparent 70%),
+    radial-gradient(900px 380px at 92% 0%, rgba(194,103,31,.13), transparent 68%),
+    #fdfcf9;
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:40px;align-items:center;
+  padding:46px 0 48px;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,46px);
+  line-height:1.18;letter-spacing:.02em;font-weight:900;
+  margin:14px 0 0;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(transparent 62%, #cfe8e0 62%);
+  padding:0 4px;
+}
+.hero-lead{
+  margin-top:16px;font-size:15.5px;color:var(--ink-2);max-width:44em;
+}
+.hero-lead strong{color:var(--ink);font-weight:700}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.16em;color:var(--brand);
+  font-weight:700;text-transform:uppercase;
+}
+.kicker::before{content:"";width:22px;height:2px;background:var(--brand);border-radius:2px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .12s,background .15s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:26px;margin-top:28px;
+  padding-top:20px;border-top:1px dashed var(--line);
+}
+.hero-stats div b{display:block;font-size:21px;font-weight:900;color:var(--brand);letter-spacing:.02em}
+.hero-stats div span{font-size:12.5px;color:var(--ink-3)}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 30px rgba(15,92,77,.14))}
+
+/* ---------- 主布局：左侧单栏 ---------- */
+.layout{
+  display:grid;
+  grid-template-columns:216px minmax(0,1fr);
+  gap:34px;
+  padding:34px 0 0;
+  align-items:start;
+}
+.side{
+  position:sticky;top:calc(var(--stick) + 16px);
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:16px 14px;
+  box-shadow:var(--shadow-sm);
+}
+.side h2{
+  font-size:11.5px;letter-spacing:.2em;color:var(--ink-3);
+  font-weight:700;text-transform:uppercase;padding:0 6px 10px;
+}
+.side-nav{display:flex;flex-direction:column;gap:2px}
+.side-nav a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border-radius:9px;font-size:14px;color:var(--ink-2);
+  transition:background .14s,color .14s;
+}
+.side-nav a span{font-size:11.5px;color:#a7aeb7;font-variant-numeric:tabular-nums}
+.side-nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.side-nav a:hover span{color:var(--brand-2)}
+.side-note{
+  margin-top:14px;padding:12px;border-radius:10px;
+  background:var(--accent-soft);font-size:12.5px;line-height:1.65;color:#7a4b1d;
+}
+.side-note b{display:block;font-size:13px;color:var(--accent);margin-bottom:3px}
+
+.main{min-width:0;display:flex;flex-direction:column;gap:34px}
+
+/* ---------- 通用板块 ---------- */
+.panel{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:26px 26px 28px;
+  box-shadow:var(--shadow-sm);
+}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:20px;font-weight:800;letter-spacing:.01em;line-height:1.35;
+  display:flex;align-items:center;gap:10px;
+}
+.sec-head h2::before{
+  content:"";width:5px;height:19px;border-radius:3px;
+  background:linear-gradient(var(--brand),var(--brand-2));flex:none;
+}
+.sec-head p{font-size:13px;color:var(--ink-3);margin-top:2px}
+.sec-link{font-size:13px;font-weight:700;color:var(--brand);white-space:nowrap}
+.sec-link:hover{text-decoration:underline;text-underline-offset:3px}
+
+.overview p{font-size:14.5px;color:var(--ink-2);line-height:1.85}
+.overview p + p{margin-top:12px}
+.overview strong{color:var(--brand);font-weight:700}
+.ov-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ov-tags li{
+  font-size:12.5px;padding:4px 11px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:600;
+}
+
+/* 精选卡片 */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
+  gap:18px;
+}
+.card{
+  border:1px solid var(--line);
+  border-radius:var(--radius-sm);
+  overflow:hidden;
+  background:#fff;
+  display:flex;flex-direction:column;
+  transition:border-color .16s,box-shadow .16s,transform .16s;
+}
+.card:hover{border-color:#c3d8d1;box-shadow:0 6px 20px rgba(15,92,77,.09);transform:translateY(-2px)}
+.card-thumb{position:relative;aspect-ratio:4/3;background:#eef1f0;overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.card-thumb .type{
+  position:absolute;left:10px;top:10px;
+  background:rgba(15,92,77,.92);color:#fff;
+  font-size:11px;font-weight:700;letter-spacing:.06em;
+  padding:3px 9px;border-radius:999px;
+}
+.card-body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;font-weight:800;line-height:1.45}
+.card-body p{font-size:13px;color:var(--ink-3);line-height:1.7;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{
+  font-size:11.5px;padding:2px 8px;border-radius:6px;
+  background:#f2f4f4;color:var(--ink-2);
+}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:12px;color:var(--ink-3);
+  padding-top:9px;border-top:1px dashed var(--line-2);
+}
+.score{color:var(--accent);font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
+
+/* 动态列表 */
+.updates{display:flex;flex-direction:column}
+.updates li{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;
+  padding:12px 2px;border-bottom:1px dashed var(--line-2);
+  align-items:baseline;
+}
+.updates li:last-child{border-bottom:0}
+.updates time{font-size:12px;color:var(--brand);font-weight:700;font-variant-numeric:tabular-nums}
+.updates b{font-weight:700;font-size:14px}
+.updates span{color:var(--ink-3);font-size:13px}
+.updates .new{
+  display:inline-block;font-size:10.5px;font-weight:800;
+  color:#fff;background:var(--accent);border-radius:4px;
+  padding:0 5px;margin-left:6px;vertical-align:1px;letter-spacing:.06em;
+}
+
+/* 分类筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filters button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:6px 15px;font-size:13px;color:var(--ink-2);cursor:pointer;
+  transition:.15s;
+}
+.filters button:hover{border-color:var(--brand-2);color:var(--brand)}
+.filters button[aria-pressed="true"]{
+  background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;
+}
+.cat-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:12px;
+}
+.cat{
+  border:1px solid var(--line);border-radius:10px;padding:13px 14px;
+  background:#fcfdfc;display:flex;flex-direction:column;gap:4px;
+  transition:.15s;
+}
+.cat:hover{border-color:var(--brand-2);background:var(--brand-soft)}
+.cat b{font-size:14.5px;font-weight:800}
+.cat span{font-size:12px;color:var(--ink-3);line-height:1.6}
+.cat em{font-style:normal;font-size:11.5px;color:var(--brand);font-weight:700;margin-top:2px}
+.empty{
+  display:none;padding:22px;text-align:center;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:10px;font-size:13.5px;
+}
+.empty.show{display:block}
+
+/* 深度解析 */
+.deep{max-width:52em}
+.deep p{font-size:14.5px;color:var(--ink-2);line-height:1.9}
+.deep h3{
+  font-size:16px;font-weight:800;margin:22px 0 8px;
+  padding-left:12px;border-left:4px solid var(--brand-2);
+}
+.deep ul{margin:10px 0 0;display:flex;flex-direction:column;gap:7px}
+.deep ul li{
+  font-size:14px;color:var(--ink-2);padding-left:18px;position:relative;line-height:1.8;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:4px;top:11px;
+  width:6px;height:6px;border-radius:50%;background:var(--brand-2);
+}
+.deep ul li b{color:var(--ink);font-weight:700}
+
+/* 体验路径 步骤 */
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:0}
+.steps li{
+  counter-increment:s;
+  display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;
+  padding:16px 0;border-bottom:1px dashed var(--line-2);
+}
+.steps li:last-child{border-bottom:0;padding-bottom:0}
+.steps li::before{
+  content:counter(s,decimal-leading-zero);
+  font-size:15px;font-weight:900;color:var(--brand);
+  background:var(--brand-soft);border-radius:9px;
+  height:34px;display:flex;align-items:center;justify-content:center;
+  font-variant-numeric:tabular-nums;
+}
+.steps b{font-size:14.5px;display:block;margin-bottom:2px}
+.steps p{font-size:13.5px;color:var(--ink-3);line-height:1.75}
+
+/* 榜单 */
+.board{display:flex;flex-direction:column;gap:0}
+.board li{
+  display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;
+  align-items:center;padding:11px 0;border-bottom:1px solid var(--line-2);
+}
+.board li:last-child{border-bottom:0}
+.board .rank{
+  font-size:14px;font-weight:900;color:#b9c0c8;font-variant-numeric:tabular-nums;text-align:center;
+}
+.board li:nth-child(-n+3) .rank{color:var(--accent)}
+.board b{font-size:14px;font-weight:700}
+.board small{display:block;font-size:12px;color:var(--ink-3);font-weight:400;margin-top:1px}
+.board .bar{
+  width:74px;height:6px;border-radius:99px;background:#eef0f2;overflow:hidden;
+}
+.board .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand-2),var(--brand));border-radius:99px}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+.faq details{
+  border:1px solid var(--line);border-radius:10px;background:#fcfdfc;
+  padding:0 15px;
+}
+.faq details[open]{border-color:#bcd8d0;background:#fff;box-shadow:var(--shadow-sm)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:13px 26px 13px 0;position:relative;
+  font-size:14.5px;font-weight:700;line-height:1.6;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:2px;top:11px;
+  font-size:19px;color:var(--brand);font-weight:400;line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:13.5px;color:var(--ink-2);line-height:1.85;padding:0 0 14px;border-top:1px dashed var(--line-2);margin-top:-2px;padding-top:11px}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(276px,1fr));gap:14px}
+.cmt{
+  border:1px solid var(--line);border-radius:11px;padding:14px 15px;
+  background:#fcfdfc;display:flex;flex-direction:column;gap:8px;
+}
+.cmt-top{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:30px;height:30px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12.5px;font-weight:800;color:#fff;letter-spacing:.02em;
+}
+.cmt-top b{font-size:13px;font-weight:700}
+.cmt-top small{font-size:11px;color:#a7aeb7;margin-left:auto;font-variant-numeric:tabular-nums}
+.cmt p{font-size:13px;color:var(--ink-2);line-height:1.75}
+.cmt p em{font-style:normal;color:var(--brand);font-weight:700}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.news article{border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#fff}
+.news img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.news .n-body{padding:13px 14px 15px}
+.news h3{font-size:14.5px;font-weight:800;line-height:1.5}
+.news time{display:block;font-size:11.5px;color:var(--brand);font-weight:700;margin:5px 0 6px;font-variant-numeric:tabular-nums}
+.news p{font-size:12.5px;color:var(--ink-3);line-height:1.7}
+
+/* 推荐标签索引 */
+.rel{display:flex;flex-wrap:wrap;gap:9px}
+.rel a{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);border-radius:999px;
+  padding:7px 15px;font-size:13px;color:var(--ink-2);background:#fff;
+  transition:.15s;
+}
+.rel a:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.rel a::before{content:"#";color:#b3bcc5;font-weight:700}
+.rel a:hover::before{color:var(--brand-2)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:20px;display:flex;flex-direction:column;gap:16px}
+.timeline::before{
+  content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-20px;top:6px;
+  width:12px;height:12px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--brand-2);
+}
+.timeline time{font-size:12px;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums}
+.timeline b{display:block;font-size:14px;margin-top:1px}
+.timeline p{font-size:13px;color:var(--ink-3);line-height:1.7}
+
+/* ---------- 页尾 ---------- */
+.foot{
+  margin-top:46px;background:#12211d;color:#c6d3ce;padding:42px 0 26px;font-size:13.5px;
+}
+.foot-grid{
+  display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px;
+}
+.foot .brand-txt b{color:#fff}
+.foot .brand-txt span{color:#7d9a92}
+.foot-about{margin-top:14px;line-height:1.8;color:#93a8a2;max-width:30em}
+.foot h4{font-size:13px;color:#fff;font-weight:800;margin-bottom:11px;letter-spacing:.06em}
+.foot ul{display:flex;flex-direction:column;gap:8px}
+.foot ul a{color:#a9bdb7;font-size:13px}
+.foot ul a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.foot-bottom{
+  margin-top:32px;padding-top:18px;border-top:1px solid #22352f;
+  display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;
+  font-size:12px;color:#7d928c;line-height:1.8;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .layout{grid-template-columns:1fr;gap:26px}
+  .side{position:static;order:-1}
+  .side-nav{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .side-nav a{padding:6px 12px;background:#f5f7f6;border-radius:999px;font-size:13px}
+  .side-nav a span{display:none}
+  .side h2{padding-bottom:8px}
+  .side-note{margin-top:12px}
+  .hero-grid{grid-template-columns:1fr;gap:26px;padding:34px 0 36px}
+  .hero-art{max-width:480px}
+  .nav{display:none}
+  .menu-btn{display:inline-block}
+  .nav.open{
+    display:flex;position:absolute;left:0;right:0;top:var(--head-h);
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 18px;flex-wrap:wrap;gap:6px;overflow:visible;
+    box-shadow:var(--shadow);
+  }
+  .foot-grid{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media (max-width:740px){
+  .wrap{padding:0 16px}
+  .panel{padding:20px 17px 22px;border-radius:12px}
+  .main{gap:26px}
+  .search input{width:96px}
+  .search button{padding:5px 9px}
+  .hero-stats{gap:18px}
+  .hero-stats div b{font-size:18px}
+  .cards{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .board li{grid-template-columns:26px minmax(0,1fr);row-gap:6px}
+  .board .bar{grid-column:2;width:100%}
+  .updates li{grid-template-columns:1fr;gap:2px}
+  .steps li{grid-template-columns:32px minmax(0,1fr);gap:11px}
+  .sec-head h2{font-size:18px}
+}
+@media (max-width:420px){
+  .search{display:none}
+  .brand-txt span{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice" role="region" aria-label="最新更新公告">
+  <div class="wrap">
+    <span class="tag">更新</span>
+    <p class="roll">本周新增 9 家东莞精品区门店档案：松山湖「拾光豆仓」、莞城「侨记冰室」、南城「纸间书店」已上线，另附 3 条周末路线。</p>
+    <a href="#updates">查看更新</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="东莞精品区 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="东莞精品区标志：街区屋脊与豆形组合">
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="#0f5c4d"/>
+        <path d="M9 26.5V17.2l7-4.6 7 4.6v9.3" fill="none" stroke="#e6f1ed" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="27.6" cy="16.2" r="4.4" fill="#c2671f"/>
+        <path d="M27.6 12.2c-1.4 1.5-1.4 6.5 0 8" fill="none" stroke="#fdfcf9" stroke-width="1.3" stroke-linecap="round"/>
+        <path d="M9 30.6h22" stroke="#c8ded7" stroke-width="2.1" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-txt">
+        <b>东莞精品区</b>
+        <span>Dongguan Select</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#overview">街区概览</a>
+      <a href="#picks">精选门店</a>
+      <a href="#updates">动态</a>
+      <a href="#cats">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">体验路径</a>
+      <a href="#faq">问答</a>
+      <a href="#comments">评论</a>
+    </nav>
+
+    <div class="head-actions">
+      <div class="search">
+        <input id="q" type="search" placeholder="搜门店 / 街区 / 品类" aria-label="在精选门店中搜索">
+        <button type="button" id="qbtn">搜索</button>
+      </div>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">东莞 · 品质生活街区指南</p>
+      <h1><em>东莞精品区</em></h1>
+      <p class="hero-lead">
+        一份把东莞当成街区来逛的精选清单：莞城的骑楼老铺、南城的独立咖啡、松山湖的湖边书店、虎门的买手集合店，
+        按品类、时段与预算整理成可以直接照着走的路线。<strong>不做泛泛推荐，每一条都写清楚它凭什么值得你跑一趟。</strong>
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#picks">看 9 家新上榜门店</a>
+        <a class="btn btn-ghost" href="#guide">按周末路线挑</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>312</b><span>在册门店档案</span></div>
+        <div><b>18</b><span>覆盖镇街与片区</span></div>
+        <div><b>46</b><span>条可执行路线</span></div>
+        <div><b>每周三</b><span>固定更新日</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 520 420" role="img" aria-label="东莞精品区街区构成示意：骑楼、咖啡杯、书页与路线">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#eaf4f0"/><stop offset="1" stop-color="#fdfcf9"/>
+          </linearGradient>
+          <linearGradient id="bld" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#12816b"/><stop offset="1" stop-color="#0f5c4d"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="520" height="420" rx="22" fill="url(#sky)"/>
+        <circle cx="418" cy="88" r="42" fill="#f7e2cc"/>
+        <circle cx="418" cy="88" r="26" fill="#c2671f" opacity=".55"/>
+
+        <!-- 骑楼 -->
+        <g>
+          <rect x="52" y="196" width="118" height="132" rx="6" fill="url(#bld)"/>
+          <rect x="64" y="212" width="24" height="30" rx="4" fill="#e6f1ed" opacity=".85"/>
+          <rect x="100" y="212" width="24" height="30" rx="4" fill="#e6f1ed" opacity=".55"/>
+          <rect x="134" y="212" width="24" height="30" rx="4" fill="#e6f1ed" opacity=".85"/>
+          <rect x="64" y="256" width="24" height="30" rx="4" fill="#e6f1ed" opacity=".5"/>
+          <rect x="100" y="256" width="24" height="30" rx="4" fill="#e6f1ed" opacity=".85"/>
+          <rect x="134" y="256" width="24" height="30" rx="4" fill="#e6f1ed" opacity=".5"/>
+          <path d="M44 196h134l-10-16H54z" fill="#0b4a3e"/>
+        </g>
+        <!-- 书店 -->
+        <g>
+          <rect x="188" y="160" width="126" height="168" rx="6" fill="#123f36"/>
+          <rect x="200" y="178" width="102" height="44" rx="4" fill="#fdfcf9" opacity=".9"/>
+          <path d="M212 200h20M240 200h20M268 200h20" stroke="#0f5c4d" stroke-width="4" stroke-linecap="round"/>
+          <rect x="200" y="236" width="46" height="92" rx="4" fill="#e6f1ed" opacity=".28"/>
+          <rect x="256" y="236" width="46" height="92" rx="4" fill="#e6f1ed" opacity=".16"/>
+        </g>
+        <!-- 咖啡 -->
+        <g>
+          <rect x="332" y="228" width="140" height="100" rx="8" fill="#fff" stroke="#dbe4e1" stroke-width="2"/>
+          <path d="M360 292h44v-26h-44z" fill="#c2671f" opacity=".85"/>
+          <path d="M404 274c12 0 12 18 0 18" fill="none" stroke="#c2671f" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+          <path d="M368 258c0-8 6-8 6-16M382 258c0-8 6-8 6-16" fill="none" stroke="#b9c6c2" stroke-width="3" stroke-linecap="round"/>
+          <rect x="352" y="248" width="88" height="6" rx="3" fill="#e6f1ed"/>
+        </g>
+        <!-- 路线 -->
+        <path d="M60 356c62 0 62-30 124-30s62 22 124 22 62-26 124-26" fill="none" stroke="#12816b" stroke-width="3" stroke-dasharray="7 8" stroke-linecap="round" opacity=".55"/>
+        <circle cx="60" cy="356" r="6" fill="#c2671f"/>
+        <circle cx="308" cy="348" r="6" fill="#0f5c4d"/>
+        <circle cx="432" cy="322" r="6" fill="#c2671f"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左侧频道/分类导航 -->
+    <aside class="side" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <nav class="side-nav" aria-label="频道列表">
+        <a href="#overview">街区概览 <span>01</span></a>
+        <a href="#picks">精选门店 <span>02</span></a>
+        <a href="#updates">本周动态 <span>03</span></a>
+        <a href="#cats">品类入口 <span>04</span></a>
+        <a href="#deep">深度解析 <span>05</span></a>
+        <a href="#guide">体验路径 <span>06</span></a>
+        <a href="#board">口碑榜单 <span>07</span></a>
+        <a href="#faq">常见问答 <span>08</span></a>
+        <a href="#comments">街坊评论 <span>09</span></a>
+        <a href="#news">相关资讯 <span>10</span></a>
+        <a href="#rel">延伸方向 <span>11</span></a>
+        <a href="#timeline">更新日志 <span>12</span></a>
+      </nav>
+      <div class="side-note">
+        <b>本周更新日：11 月 25 日</b>
+        新增松山湖、莞城、虎门 9 家门店档案，修订 4 条旧档案的营业时间。
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main">
+
+      <!-- 01 概览 -->
+      <section class="panel overview" id="overview">
+        <div class="sec-head">
+          <h2>东莞精品区是什么</h2>
+          <span class="sec-link">312 条在册档案</span>
+        </div>
+        <p>
+          这里说的“精品区”，不是某一条具体的商业街，而是东莞城区里被反复验证过的品质消费片区集合：莞城西正路与振华路一带的骑楼老铺，南城第一国际与鸿福路周边的独立咖啡和买手店，
+          松山湖环湖的书店与轻食，虎门万达外侧的服饰集合店，以及石龙中山路保留完整的旧式茶楼。它们共同点是体量不大、主理人亲自在场、单一品类做到足够深。
+        </p>
+        <p>
+          内容按四条线组织：<strong>门店档案</strong>记录出品种类、价格区间、营业时段和排队规律；<strong>街区路线</strong>把同一片区三到五个点位串成半日或一日行程；
+          <strong>品类对比</strong>回答“手冲咖啡和冷萃在这几个店怎么选”“买手店与品牌直营的差价来自哪里”；<strong>社区反馈</strong>收录街坊与常客的真实评价，包括中性甚至不满意的部分。
+        </p>
+        <p>
+          目前值得优先关注的方向有三类：莞城老铺的早茶与糖水时段（上午 7 点到 10 点出品最稳）、南城独立咖啡的工作日下午（人少、座位宽松、适合带电脑），
+          以及松山湖周末的湖景书店（下午四点后光线最好但需排队）。东莞精品区的门店平均生命周期约 14 个月，档案每季度复核一次营业状态。
+        </p>
+        <ul class="ov-tags">
+          <li>莞城骑楼老铺</li>
+          <li>南城独立咖啡</li>
+          <li>松山湖湖景书店</li>
+          <li>虎门买手集合店</li>
+          <li>石龙旧式茶楼</li>
+          <li>半日街区路线</li>
+        </ul>
+      </section>
+
+      <!-- 02 精选门店 -->
+      <section class="panel" id="picks">
+        <div class="sec-head">
+          <div>
+            <h2>精选门店推荐</h2>
+            <p>按“去了不后悔”标准筛出的 9 家，含出品、价格与排队提示</p>
+          </div>
+          <a class="sec-link" href="#cats">按品类筛选 →</a>
+        </div>
+        <div class="cards" id="cardList">
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-shiguang-dou09/400/300" width="400" height="300" loading="lazy" alt="松山湖拾光豆仓咖啡门店内景">
+              <span class="type">独立咖啡</span>
+            </div>
+            <div class="card-body">
+              <h3>拾光豆仓（松山湖店）</h3>
+              <p>自己烘焙的单品豆每周轮换，浅烘埃塞和深烘巴西同时在架。店里只放八张桌，工作日下午几乎不用等位，靠窗位置能看到湖面。</p>
+              <div class="chips"><span>手冲单品</span><span>自烘豆</span><span>湖景窗位</span></div>
+              <div class="card-meta"><span>人均 ¥42 · 10:00–22:00</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-qiaoji-bing03/400/300" width="400" height="300" loading="lazy" alt="莞城侨记冰室骑楼门面与冻柠茶">
+              <span class="type">老铺茶餐厅</span>
+            </div>
+            <div class="card-body">
+              <h3>侨记冰室（振华路）</h3>
+              <p>1987 年开到现在，冻柠茶用的是手捶青柠，西多士现煎。早上七点半开门，九点前基本坐满本地街坊，游客高峰在十一点之后。</p>
+              <div class="chips"><span>冻柠茶</span><span>西多士</span><span>骑楼老店</span></div>
+              <div class="card-meta"><span>人均 ¥28 · 07:30–20:00</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-zhijian-shu07/400/300" width="400" height="300" loading="lazy" alt="南城纸间书店书架与阅读区">
+              <span class="type">独立书店</span>
+            </div>
+            <div class="card-body">
+              <h3>纸间书店（第一国际）</h3>
+              <p>以设计、建筑与城市研究类图书为主，选品偏冷门。店内设 12 个阅读座，购书可换一杯手冲，每月最后一个周六有作者分享。</p>
+              <div class="chips"><span>设计图书</span><span>阅读座</span><span>作者分享</span></div>
+              <div class="card-meta"><span>人均 ¥65 · 11:00–21:30</span><span class="score">9.0</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-humen-maishou12/400/300" width="400" height="300" loading="lazy" alt="虎门买手集合店服饰陈列">
+              <span class="type">买手集合店</span>
+            </div>
+            <div class="card-body">
+              <h3>未名集合（虎门万达外街）</h3>
+              <p>主营日系与国内独立设计师品牌，尺码偏小，试衣间只有两间。换季折扣集中在 1 月和 7 月，平时不打折但可议价旧款。</p>
+              <div class="chips"><span>独立设计师</span><span>日系剪裁</span><span>换季折扣</span></div>
+              <div class="card-meta"><span>人均 ¥380 · 12:00–22:00</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-shilong-chalou05/400/300" width="400" height="300" loading="lazy" alt="石龙中山路旧式茶楼点心推车">
+              <span class="type">旧式茶楼</span>
+            </div>
+            <div class="card-body">
+              <h3>中山路茶楼（石龙）</h3>
+              <p>还保留点心推车的老茶楼，凤爪和糯米鸡是招牌。早市六点半开，十点后部分点心售罄，二楼靠窗能看到整条骑楼街。</p>
+              <div class="chips"><span>推车点心</span><span>早市</span><span>骑楼街景</span></div>
+              <div class="card-meta"><span>人均 ¥45 · 06:30–14:00</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-nancheng-mianshi18/400/300" width="400" height="300" loading="lazy" alt="南城手作面包店出炉面包陈列">
+              <span class="type">手作烘焙</span>
+            </div>
+            <div class="card-body">
+              <h3>麦序面包房（鸿福路）</h3>
+              <p>每天两次出炉，早上 8 点和下午 3 点。欧包用天然酵种，可颂层次清楚但不甜腻。下午出炉后一小时内是最好吃的时候。</p>
+              <div class="chips"><span>天然酵种</span><span>两次出炉</span><span>可颂</span></div>
+              <div class="card-meta"><span>人均 ¥35 · 08:00–20:30</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-wanchang-shiji15/400/300" width="400" height="300" loading="lazy" alt="万江周末文创市集摊位">
+              <span class="type">文创市集</span>
+            </div>
+            <div class="card-body">
+              <h3>万江周末市集（下坝坊）</h3>
+              <p>每周六日下午开摊，以本地手作、陶艺和二手书为主，约 40 个摊位。雨天顺延，摊位构成每月轮换，陶艺类通常在东侧。</p>
+              <div class="chips"><span>本地手作</span><span>陶艺</span><span>二手书</span></div>
+              <div class="card-meta"><span>免费入场 · 周六日 14:00–21:00</span><span class="score">8.5</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-changping-tangshui21/400/300" width="400" height="300" loading="lazy" alt="常平糖水铺双皮奶与姜撞奶">
+              <span class="type">糖水铺</span>
+            </div>
+            <div class="card-body">
+              <h3>和记糖水（常平振兴路）</h3>
+              <p>双皮奶用本地水牛奶，姜撞奶现撞现等三分钟。夏天加冰的绿豆沙卖得最快，晚上九点后基本只剩热的。</p>
+              <div class="chips"><span>双皮奶</span><span>姜撞奶</span><span>宵夜时段</span></div>
+              <div class="card-meta"><span>人均 ¥18 · 14:00–24:00</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-songshanhu-jianshi26/400/300" width="400" height="300" loading="lazy" alt="松山湖轻食店沙拉与湖景露台">
+              <span class="type">轻食简餐</span>
+            </div>
+            <div class="card-body">
+              <h3>湖畔小食（松山湖滨湖路）</h3>
+              <p>主打沙拉、三明治与冷压果汁，露台位正对湖面。骑行客多，周末中午 12 点到 1 点需要等 20 分钟左右。</p>
+              <div class="chips"><span>冷压果汁</span><span>露台位</span><span>骑行补给</span></div>
+              <div class="card-meta"><span>人均 ¥52 · 09:30–20:00</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+        </div>
+        <p class="empty" id="emptyTip">没有匹配的门店，换个关键词试试，比如“咖啡”“糖水”“书店”。</p>
+      </section>
+
+      <!-- 03 动态 -->
+      <section class="panel" id="updates">
+        <div class="sec-head">
+          <div>
+            <h2>本周动态与档期变化</h2>
+            <p>11 月 23 日至 11 月 29 日，共 10 条</p>
+          </div>
+          <span class="sec-link">每周三更新</span>
+        </div>
+        <ul class="updates">
+          <li><time>11-29</time><div><b>拾光豆仓上新耶加雪菲日晒<span class="new">新</span></b><br><span>本周开始供应，限量 30 杯/天，手冲价维持 ¥38 不变。</span></div></li>
+          <li><time>11-28</time><div><b>纸间书店 12 月作者分享排期公布</b><br><span>12 月 6 日主题为“城中村改造与街区记忆”，需提前在店内登记。</span></div></li>
+          <li><time>11-27</time><div><b>侨记冰室恢复西多士堂食<span class="new">新</span></b><br><span>此前因设备检修暂停两周，现已恢复，供应时段为 07:30–11:00。</span></div></li>
+          <li><time>11-26</time><div><b>万江周末市集雨天顺延通知</b><br><span>11 月 30 日场次照常，如遇中雨顺延至 12 月 1 日周日。</span></div></li>
+          <li><time>11-25</time><div><b>未名集合冬季换季折扣开启</b><br><span>旧款 5 折起，新品不参与，折扣区在店铺最里侧。</span></div></li>
+          <li><time>11-25</time><div><b>湖畔小食调整营业时间</b><br><span>冬季改为 09:30–20:00，露台区 18:00 后停止点单。</span></div></li>
+          <li><time>11-24</time><div><b>中山路茶楼新增两款怀旧点心</b><br><span>鸡球大包与猪润烧卖回归，仅早市供应，售完即止。</span></div></li>
+          <li><time>11-23</time><div><b>莞城骑楼街夜间照明改造完工</b><br><span>西正路至振华路段晚间 18:30 后亮灯，夜间逛街体验改善。</span></div></li>
+          <li><time>11-23</time><div><b>麦序面包房可颂改为每日限售</b><br><span>每场出炉限 60 个，售完不再补做，建议出炉后半小时内到店。</span></div></li>
+          <li><time>11-22</time><div><b>和记糖水延长宵夜时段</b><br><span>周末营业至 24:00，工作日仍为 23:00 打烊。</span></div></li>
+        </ul>
+      </section>
+
+      <!-- 04 分类入口 + 筛选 -->
+      <section class="panel" id="cats">
+        <div class="sec-head">
+          <div>
+            <h2>按品类找店</h2>
+            <p>点击品类可筛选上方精选门店，再次点击取消</p>
+          </div>
+          <a class="sec-link" href="#picks">回到门店列表</a>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="品类筛选">
+          <button type="button" data-cat="全部" aria-pressed="true">全部</button>
+          <button type="button" data-cat="独立咖啡" aria-pressed="false">独立咖啡</button>
+          <button type="button" data-cat="老铺茶餐厅" aria-pressed="false">老铺茶餐厅</button>
+          <button type="button" data-cat="独立书店" aria-pressed="false">独立书店</button>
+          <button type="button" data-cat="买手集合店" aria-pressed="false">买手集合店</button>
+          <button type="button" data-cat="旧式茶楼" aria-pressed="false">旧式茶楼</button>
+          <button type="button" data-cat="手作烘焙" aria-pressed="false">手作烘焙</button>
+          <button type="button" data-cat="文创市集" aria-pressed="false">文创市集</button>
+          <button type="button" data-cat="糖水铺" aria-pressed="false">糖水铺</button>
+          <button type="button" data-cat="轻食简餐" aria-pressed="false">轻食简餐</button>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="#picks"><b>独立咖啡</b><span>手冲、冷萃、自烘豆门店</span><em>58 家档案</em></a>
+          <a class="cat" href="#picks"><b>老铺茶餐厅</b><span>冻柠茶、西多士、骑楼老店</span><em>41 家档案</em></a>
+          <a class="cat" href="#picks"><b>独立书店</b><span>设计图书、阅读座、分享会</span><em>16 家档案</em></a>
+          <a class="cat" href="#picks"><b>买手集合店</b><span>独立设计师、日系剪裁</span><em>33 家档案</em></a>
+          <a class="cat" href="#picks"><b>旧式茶楼</b><span>推车点心、早市、怀旧款</span><em>27 家档案</em></a>
+          <a class="cat" href="#picks"><b>手作烘焙</b><span>天然酵种、欧包、可颂</span><em>45 家档案</em></a>
+          <a class="cat" href="#picks"><b>文创市集</b><span>本地手作、陶艺、二手书</span><em>12 处场地</em></a>
+          <a class="cat" href="#picks"><b>糖水铺</b><span>双皮奶、姜撞奶、宵夜</span><em>52 家档案</em></a>
+        </div>
+      </section>
+
+      <!-- 05 深度解析 -->
+      <section class="panel deep" id="deep">
+        <div class="sec-head">
+          <h2>深度解析：东莞这几类店到底差在哪</h2>
+        </div>
+        <p>
+          同样是“精品”，莞城老铺、南城新店与松山湖片区走的完全是三条路。判断一家店值不值得专程去，先看它落在哪一类，再看它在这个类型里做到了什么程度。
+        </p>
+
+        <h3>老铺的价值在时段，不在装修</h3>
+        <p>
+          莞城振华路、石龙中山路一带的老铺，核心竞争力是固定的出品节奏。侨记冰室的冻柠茶上午手捶、下午补货，口感差别明显；中山路茶楼的推车点心在六点半到九点半之间最全，过了十点只剩零星几款。这类店的“精品”体现在工艺没有退化，而不在于空间设计。
+        </p>
+        <ul>
+          <li><b>看时段：</b>老铺的招牌往往只在特定时段供应，早市与午市出品差别大。</li>
+          <li><b>看人手：</b>老师傅在场的店，出品稳定性明显高于轮班制门店。</li>
+          <li><b>看本地客比例：</b>工作日上午本地街坊占多数，说明价格与口味都站得住。</li>
+        </ul>
+
+        <h3>南城新店的差异在选品深度</h3>
+        <p>
+          第一国际与鸿福路周边聚集了大量独立咖啡与书店，同质化严重。真正拉开差距的是选品是否克制：拾光豆仓只做自烘单品，菜单常年不超过十二项；纸间书店的设计类图书按城市研究、建筑图集、字体排印分区，冷门但成体系。选品越窄，判断成本越低。
+        </p>
+
+        <h3>松山湖与虎门：场景溢价与价格透明度</h3>
+        <p>
+          松山湖的门店普遍带湖景或露台，价格比城区同类高 15%–25%，这部分溢价买的是座位舒适度与停留时长，适合带电脑久坐。虎门的买手集合店则相反，价格透明度是核心问题：独立设计师品牌没有统一吊牌价，同一件衣服在不同店的差价可能超过三成，换季折扣期是入手窗口。
+        </p>
+        <ul>
+          <li><b>湖景店：</b>优先看座位密度与插座，而不是菜单长度。</li>
+          <li><b>买手店：</b>先确认品牌与款号，再横向比价，折扣季集中在 1 月与 7 月。</li>
+        </ul>
+        <p>
+          把这四类放在一起看，东莞精品区的判断标准其实很一致：<strong>单一品类做深、主理人长期在场、价格与出品对得上</strong>。三条里缺两条，基本可以跳过。
+        </p>
+      </section>
+
+      <!-- 06 体验路径 -->
+      <section class="panel" id="guide">
+        <div class="sec-head">
+          <div>
+            <h2>第一次逛，按这个顺序走</h2>
+            <p>从判断类型到安排时段，四步决定一天怎么花</p>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>
+            <div>
+              <b>先定片区，再定店</b>
+              <p>莞城适合上午（早茶与骑楼街），南城适合下午（咖啡与书店），松山湖适合傍晚（湖景与轻食），虎门适合专门跑一趟买衣服。跨片区通勤平均 40 分钟，一天最多安排两个片区。</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <b>用“招牌单品”判断值不值得去</b>
+              <p>每家店档案里都写了招牌单品和供应时段。如果招牌单品你不吃或不在供应时段，这家店对你的价值会直接下降一半，不必勉强。</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <b>同类店只选一家，避免重复</b>
+              <p>同片区的手冲咖啡馆出品差距通常在 10% 以内，选座位更舒服的那家即可。真正值得多跑的是品类不同的店，比如一家咖啡加一家书店。</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <b>留出排队与售罄的余量</b>
+              <p>麦序面包房的可颂出炉后半小时内售罄，湖畔小食周末中午等位 20 分钟。把这类店安排在时段开头，比排在行程末尾稳妥。</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 07 口碑榜单 -->
+      <section class="panel" id="board">
+        <div class="sec-head">
+          <div>
+            <h2>街坊口碑榜（11 月）</h2>
+            <p>按近 30 天评论提及率与复访意愿综合排序</p>
+          </div>
+          <a class="sec-link" href="#comments">看完整评论 →</a>
+        </div>
+        <ul class="board">
+          <li><span class="rank">1</span><div><b>拾光豆仓（松山湖店）<small>复访意愿 92% · 手冲单品提及最多</small></b></div><span class="bar"><i style="width:92%"></i></span></li>
+          <li><span class="rank">2</span><div><b>纸间书店（第一国际）<small>复访意愿 89% · 选品冷门但成体系</small></b></div><span class="bar"><i style="width:89%"></i></span></li>
+          <li><span class="rank">3</span><div><b>侨记冰室（振华路）<small>复访意愿 87% · 冻柠茶与西多士双高</small></b></div><span class="bar"><i style="width:87%"></i></span></li>
+          <li><span class="rank">4</span><div><b>中山路茶楼（石龙）<small>复访意愿 84% · 推车点心怀旧感强</small></b></div><span class="bar"><i style="width:84%"></i></span></li>
+          <li><span class="rank">5</span><div><b>麦序面包房（鸿福路）<small>复访意愿 81% · 可颂限售拉高期待</small></b></div><span class="bar"><i style="width:81%"></i></span></li>
+          <li><span class="rank">6</span><div><b>未名集合（虎门）<small>复访意愿 76% · 折扣季评价明显更好</small></b></div><span class="bar"><i style="width:76%"></i></span></li>
+        </ul>
+      </section>
+
+      <!-- 08 FAQ -->
+      <section class="panel" id="faq">
+        <div class="sec-head">
+          <div>
+            <h2>常见问答</h2>
+            <p>关于时段、排队、价格与选择的 6 个真实问题</p>
+          </div>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>东莞精品区的门店一般多久更新一次档案？</summary>
+            <p>固定每周三更新新增门店与营业时间变动，每季度对全部在册档案做一次营业状态复核。老铺类门店变动少，通常半年复核一次；独立咖啡与买手店换手快，复核频率更高。</p>
+          </details>
+          <details>
+            <summary>第一次去莞城，早茶和咖啡应该先选哪个？</summary>
+            <p>建议先早茶。莞城老铺的招牌点心集中在六点半到九点半，过了这个时段选择明显变少；咖啡店全天营业，可以放在早茶之后。如果只有半天，优先中山路茶楼或侨记冰室，再步行到振华路骑楼段。</p>
+          </details>
+          <details>
+            <summary>手冲咖啡和冷萃在这几家店怎么选？</summary>
+            <p>想喝出豆子差异选手冲，拾光豆仓的单品每周轮换，风味变化最明显；想喝稳定、不挑人的口感选冷萃，南城多数独立咖啡店的冷萃配方固定，出品波动小。夏天冰饮优先冷萃，冬天建议手冲。</p>
+          </details>
+          <details>
+            <summary>买手集合店和品牌直营店的差价来自哪里？</summary>
+            <p>主要来自三块：进货折扣与批量、店铺租金、以及是否含税开票。虎门部分集合店的旧款可以议价，新款通常与直营持平。判断方法是先确认品牌与款号，再对比官方渠道价格，差价超过三成要留意货源。</p>
+          </details>
+          <details>
+            <summary>松山湖的湖景店值得专程去吗？</summary>
+            <p>如果目的是久坐、带电脑或骑行后休息，值得；如果只是喝一杯咖啡，城区同类门店出品并不差，价格还低 15%–25%。湖景溢价买的是座位和停留时间，周末中午等位 20 分钟左右，建议错峰。</p>
+          </details>
+          <details>
+            <summary>周末一天最多能安排几个片区？</summary>
+            <p>两个比较稳妥。莞城与南城之间通勤约 25 分钟，可以上午莞城早茶、下午南城咖啡与书店；松山湖与虎门距离较远，各自单独安排半天更合适。三个片区以上会明显挤压实际停留时间。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 09 评论 -->
+      <section class="panel" id="comments">
+        <div class="sec-head">
+          <div>
+            <h2>街坊与常客怎么说</h2>
+            <p>共 16 条，含中性评价，按发布时间排列</p>
+          </div>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#0f5c4d">阿</span><b>阿柏在莞城</b><small>11-29</small></div><p>侨记的冻柠茶确实是手捶的，酸味比别家冲，第一次喝可能不适应，喝两次就回不去了。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c2671f">林</span><b>林小满</b><small>11-28</small></div><p>拾光豆仓的耶加日晒这周换了新批次，花香比上个月明显，就是每天只有 30 杯，去晚了就没有。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#12816b">陈</span><b>陈记老茶客</b><small>11-28</small></div><p>中山路茶楼的鸡球大包回来了，皮发得比之前松。不过推车只在早市有，十点后要自己去柜台拿。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#7a6a9c">周</span><b>周未未</b><small>11-27</small></div><p>纸间书店的选品确实偏，找城市研究类的书比网上还全。缺点是座位只有 12 个，周末基本抢不到。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3d6f8e">何</span><b>何生在虎门</b><small>11-27</small></div><p>未名集合换季折扣是真便宜，但旧款居多。新款价格和直营差不多，别指望能砍多少。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a5a3b">邓</span><b>邓小姐爱面包</b><small>11-26</small></div><p>麦序的可颂层次是好的，就是限售 60 个太紧张。我下午三点十分到，前面已经排了十几个人。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#0f5c4d">黄</span><b>黄阿叔</b><small>11-26</small></div><p>和记糖水的双皮奶用水牛奶，奶味重，甜度对我来说偏高，一般会叫少糖。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c2671f">苏</span><b>苏苏骑车</b><small>11-25</small></div><p>湖畔小食的露台位置真的好，骑完车坐半小时很舒服。但中午等位挺久，建议十一点半前到。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#12816b">梁</span><b>梁家三姐</b><small>11-25</small></div><p>万江市集的陶艺摊位每次都不一样，上周遇到一个做粗陶的，价格比商场便宜不少。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#7a6a9c">吴</span><b>吴同学</b><small>11-24</small></div><p>南城这几家咖啡店价格差不多，出品差距没想象中大，主要还是看哪家有位置坐。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3d6f8e">罗</span><b>罗太太</b><small>11-24</small></div><p>莞城骑楼那边晚上亮灯之后好看多了，带小孩散步很合适，就是部分店铺八点就关门。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a5a3b">叶</span><b>叶先生</b><small>11-23</small></div><p>中山路茶楼二楼靠窗是真的能看整条街，不过桌子小，四个人点多了放不下。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#0f5c4d">郑</span><b>郑小舟</b><small>11-23</small></div><p>建议先去纸间再去拾光，两家都在南城，走路十分钟，一个下午刚好。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c2671f">冯</span><b>冯师奶</b><small>11-22</small></div><p>和记周末开到十二点，宵夜终于有地方去了。姜撞奶要等三分钟这点要提前知道。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#12816b">许</span><b>许同学</b><small>11-22</small></div><p>虎门买手店的尺码普遍偏小，我平时穿 M，那边要拿 L，去之前最好先问清楚。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#7a6a9c">谢</span><b>谢先生</b><small>11-21</small></div><p>整体来说这几家店的招牌单品都撑得住价格，就是周末人太多，工作日体验好很多。</p></div>
+        </div>
+      </section>
+
+      <!-- 10 相关资讯 -->
+      <section class="panel" id="news">
+        <div class="sec-head">
+          <div>
+            <h2>相关资讯</h2>
+            <p>片区改造、门店开业与品类趋势</p>
+          </div>
+        </div>
+        <div class="news">
+          <article>
+            <img src="https://picsum.photos/seed/dg-news-qilou11/600/400" width="600" height="400" loading="lazy" alt="莞城骑楼街夜间照明改造后的街景">
+            <div class="n-body">
+              <h3>莞城骑楼街夜间照明改造完工</h3>
+              <time>2026-11-23</time>
+              <p>西正路至振华路段完成亮化，晚间 18:30 后开灯，沿街老铺营业时间暂未同步延长。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/dg-news-kafei14/600/400" width="600" height="400" loading="lazy" alt="南城独立咖啡馆新增门店分布">
+            <div class="n-body">
+              <h3>南城独立咖啡馆年内新增 11 家</h3>
+              <time>2026-11-20</time>
+              <p>集中在第一国际与鸿福路周边，自烘豆门店比例上升，手冲均价维持在 35–45 元区间。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/dg-news-shiji09/600/400" width="600" height="400" loading="lazy" alt="万江下坝坊周末市集摊位分布">
+            <div class="n-body">
+              <h3>万江周末市集调整摊位分区</h3>
+              <time>2026-11-18</time>
+              <p>陶艺与手作类移至东侧，二手书与唱片集中在中段，入口处新增导览牌。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/dg-news-shudian17/600/400" width="600" height="400" loading="lazy" alt="松山湖湖景书店阅读区">
+            <div class="n-body">
+              <h3>松山湖两家湖景书店延长周末营业</h3>
+              <time>2026-11-15</time>
+              <p>周末营业延至 22:00，阅读座需现场登记，单次使用上限两小时。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/dg-news-humen22/600/400" width="600" height="400" loading="lazy" alt="虎门服饰集合店街区外景">
+            <div class="n-body">
+              <h3>虎门买手集合店冬季折扣期提前</h3>
+              <time>2026-11-12</time>
+              <p>较往年提前约两周启动，旧款折扣幅度 5 折起，新品不参与活动。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/dg-news-chalou28/600/400" width="600" height="400" loading="lazy" alt="石龙中山路旧式茶楼点心">
+            <div class="n-body">
+              <h3>石龙老茶楼推车点心回归引发讨论</h3>
+              <time>2026-11-08</time>
+              <p>两家老茶楼恢复推车服务，街坊讨论集中在点心种类是否恢复到十年前水平。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 11 相关推荐 -->
+      <section class="panel" id="rel">
+        <div class="sec-head">
+          <div>
+            <h2>延伸方向</h2>
+            <p>从门店延伸到街区、时段与做法</p>
+          </div>
+        </div>
+        <div class="rel">
+          <a href="#picks">莞城振华路骑楼段</a>
+          <a href="#picks">南城第一国际咖啡带</a>
+          <a href="#picks">松山湖滨湖骑行补给</a>
+          <a href="#picks">虎门换季折扣窗口</a>
+          <a href="#guide">工作日下午路线</a>
+          <a href="#deep">老铺时段判断法</a>
+          <a href="#picks">石龙中山路早茶</a>
+          <a href="#picks">万江下坝坊市集</a>
+        </div>
+      </section>
+
+      <!-- 12 时间线 -->
+      <section class="panel" id="timeline">
+        <div class="sec-head">
+          <div>
+            <h2>更新日志</h2>
+            <p>近一个月档案变动记录</p>
+          </div>
+        </div>
+        <ul class="timeline">
+          <li><time>11-25</time><b>新增 9 家门店档案</b><p>覆盖松山湖、莞城、虎门三片区，同步补充营业时段与招牌单品。</p></li>
+          <li><time>11-18</time><b>修订 4 条旧档案营业时间</b><p>湖畔小食、和记糖水冬季时段调整，纸间书店周末延长。</p></li>
+          <li><time>11-10</time><b>新增 6 条半日路线</b><p>莞城早茶线、南城咖啡书店线、松山湖骑行线各两条。</p></li>
+          <li><time>11-03</time><b>季度营业状态复核完成</b><p>剔除 7 家已停业门店，3 家迁址门店更新地址。</p></li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- 页脚 -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="东莞精品区标志">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="#12816b"/>
+            <path d="M9 26.5V17.2l7-4.6 7 4.6v9.3" fill="none" stroke="#e6f1ed" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="27.6" cy="16.2" r="4.4" fill="#c2671f"/>
+            <path d="M9 30.6h22" stroke="#c8ded7" stroke-width="2.1" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-txt"><b>东莞精品区</b><span>Dongguan Select</span></span>
+        </div>
+        <p class="foot-about">把东莞当成街区来逛的品质生活指南，记录门店、路线与判断方法，每周三更新。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#overview">街区概览</a></li>
+          <li><a href="#picks">精选门店</a></li>
+          <li><a href="#updates">本周动态</a></li>
+          <li><a href="#cats">品类入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>判断与参考</h4>
+        <ul>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">体验路径</a></li>
+          <li><a href="#board">口碑榜单</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">街坊评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#rel">延伸方向</a></li>
+          <li><a href="#timeline">更新日志</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>数据说明：门店档案来自公开信息与实地走访记录，评分与提及率为社区汇总示例，具体营业时间以门店现场为准。</span>
+      <span>© 2026 东莞精品区 · 内容整理与编辑</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.textContent = open ? '收起' : '菜单';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 1024){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '菜单';
+      }
+    });
+  }
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var filters = Array.prototype.slice.call(document.querySelectorAll('#filters button'));
+  var empty = document.getElementById('emptyTip');
+  var q = document.getElementById('q');
+  var qbtn = document.getElementById('qbtn');
+  var currentCat = '全部';
+
+  function cardType(card){
+    var t = card.querySelector('.type');
+    return t ? t.textContent.trim() : '';
+  }
+
+  function apply(){
+    var kw = q ? q.value.trim().toLowerCase() : '';
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentCat === '全部') || (cardType(card) === currentCat);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = typeOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(empty) empty.classList.toggle('show', shown === 0);
+  }
+
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentCat = btn.getAttribute('data-cat') || '全部';
+      filters.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      apply();
+    });
+  });
+
+  if(q){
+    q.addEventListener('input', apply);
+    q.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); apply(); } });
+  }
+  if(qbtn){ qbtn.addEventListener('click', apply); }
+})();
+</script>
+</body>
+        </html>
